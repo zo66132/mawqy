@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Age Calculator</title>
+  <link rel="stylesheet" href="master.css">
+  
+
+</head>
+<body>
+
+  <script src="script.js"></script>
+  <div class="container">
+    <div class="card">
+      <div class="icon">
+        <!-- أيقونة تقويم -->
+        <svg xmlns="http://www.w3.org/2000/svg" height="48" width="48" viewBox="0 0 24 24" fill="#2b79c7">
+          <path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.1 0-2 .9-2 2v14c0 
+                   1.1.9 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 
+                   16H5V9h14v11z"/>
+        </svg>
+        
+      </div>
+
+      <h1>Age Calculator</h1>
+      <p>Discover your life in numbers</p>
+
+      <label for="age">Enter your age in years</label>
+      <input type="number" id="age" placeholder="25" required>
+
+      <button id="calculate">Calculate</button>
+
+      <div class="results">
+        <div><span src="script.js">Days:</span> <span id="days">—</span></div>
+        <div><span src="script.js">Hours:</span> <span id="hours">—</span></div>
+        <div><span src="script.js">Minutes:</span> <span id="minutes">—</span></div>
+        <div><span src="script.js">Seconds:</span> <span id="seconds">—</span></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
+
+
